@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Template Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Video Template Generator</h1>
+      <div class="steps">
+        <!-- Step 1 -->
+        <div class="step">
+          <h2>Step 1: Upload Video to Extract Properties</h2>
+          <form id="video-form" enctype="multipart/form-data">
+            <div class="input-group">
+              <input
+                type="file"
+                id="sample-video"
+                class="file-input"
+                accept="video/*"
+                required
+              />
+            </div>
+            <div class="input-group">
+              <input
+                type="number"
+                id="intro-duration"
+                name="intro-duration"
+                placeholder="Intro Duration"
+                class="text-input"
+                required
+              />
+            </div>
+            <div class="input-group">
+              <input
+                type="number"
+                id="outro-duration"
+                name="outro-duration"
+                placeholder="Outro Duration"
+                class="text-input"
+                required
+              />
+            </div>
+            <button type="submit" class="btn-upload">Upload Video</button>
+          </form>
+
+          <div id="videoProperties"></div>
+        </div>
+        <!-- Step 2 -->
+        <div class="step">
+          <h2>Step 2: Upload a Video To Create a New One Based on Template</h2>
+          <form id="generate-form" enctype="multipart/form-data">
+            <div class="input-group">
+              <input
+                type="file"
+                id="generate-file"
+                class="file-input"
+                accept="video/*"
+                required
+              />
+            </div>
+            <button type="submit" class="btn-generate">
+              Generate New Video
+            </button>
+          </form>
+          <div id="generatedVideo"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
